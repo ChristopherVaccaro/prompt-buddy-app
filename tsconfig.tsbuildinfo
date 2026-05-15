@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/assetcomposer.tsx","./src/components/filterpanel.tsx","./src/components/foldertree.tsx","./src/components/modal.tsx","./src/components/skillwizard.tsx","./src/data/seed.ts","./src/lib/assets.ts"],"version":"5.9.3"}
